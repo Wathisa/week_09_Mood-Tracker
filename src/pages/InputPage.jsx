@@ -30,12 +30,12 @@ const InputPage = () => {
 
 
   return (
-     <div className="bg-gray-200 p-8 rounded-[40px] w-full max-w-sm shadow-xl flex flex-col items-center">
-      <p className="text-[10px] text-gray-500 uppercase tracking-widest mb-1">what's your mood ninja</p>
-      <h1 className="text-xl font-bold mb-8 text-gray-800">How are you today?</h1>
+     <div className="mood-page-shell mood-input-theme bg-gray-200 p-8 rounded-[40px] w-full max-w-sm shadow-xl flex flex-col items-center">
+      <p className="mood-eyebrow text-[10px] text-gray-500 uppercase tracking-widest mb-1">what's your mood ninja</p>
+      <h1 className="mood-heading text-xl font-bold mb-8 text-gray-800">How are you today?</h1>
 
       {/* แสดงอิโมจิที่เลือกตัวใหญ่ๆ */}
-      <div className="text-8xl mb-10 transition-all duration-300 transform scale-110">
+      <div className="mood-hero-emoji text-8xl mb-10 transition-all duration-300 transform scale-110">
          {mood} 
       </div>
       
@@ -47,7 +47,7 @@ const InputPage = () => {
       <AddMood moodText={moodText} setMoodText={setMoodText} />
       
       {/* ส่วนเลือกอารมณ์ */}
-      <div className="mt-8 w-full">
+      <div className="mood-picker mt-8 w-full">
         <MoodButtons selectedMood={mood} setMood={setMood} /> 
       </div>
 

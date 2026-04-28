@@ -1,3 +1,4 @@
+import "./DisplayPage.css";
 import React, { useState, useEffect } from 'react';
 import HistoryCard from '../components/History-card';
 
@@ -18,12 +19,12 @@ const DisplayPage = () => {
   };
 
   return (
-    <div className="bg-gray-200 p-6 rounded-[40px] w-full max-w-sm shadow-xl min-h-[600px]">
-      <h2 className="text-center font-bold text-gray-700 mb-6 text-lg tracking-widest uppercase">
+    <div className="mood-page-shell mood-display-theme bg-gray-200 p-6 rounded-[40px] w-full max-w-sm shadow-xl min-h-[600px]">
+      <h2 className="mood-heading text-center font-bold text-gray-700 mb-6 text-lg tracking-widest uppercase">
         History
       </h2>
 
-      <div className="space-y-4">
+      <div className="history-stack space-y-4">
         {/* วนลูปโชว์ 8 ช่องตามดีไซน์ต้นฉบับของคุณ */}
         {[...Array(8)].map((_, i) => (
           <HistoryCard 
